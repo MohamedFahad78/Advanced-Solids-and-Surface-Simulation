@@ -1,0 +1,38 @@
+### Experiment 3: Stepped Cylindrical Shaft and Collar Part Modeling in CATIA
+
+**Aim:**
+
+To create a 3D stepped cylindrical part with a central boss and bore in 3DEXPERIENCE CATIA Part Design, and observe its relationship with the mating assembly view.
+
+**Procedure:**
+
+1. Open 3DEXPERIENCE CATIA and start a new 3D Part in Part Design.
+
+
+2. Select a plane and sketch concentric circles or a revolved profile for the stepped cylindrical ends and central boss.
+
+
+3. Extrude or revolve the sketch to form the stepped cylindrical shaft and middle section.
+
+
+4. Sketch the cross-hole or feature on the central boss and remove material using Pocket.
+
+
+5. Apply chamfers or fillets where required and review the completed 3D part in the viewport alongside its mated assembly view.
+
+**Outcome:**
+
+https://drive.google.com/file/d/1dMIsXiTP7tqmakr0c3JaO80IWrfwGUcf/view?usp=sharing
+
+
+
+<img width="1600" height="852" alt="WhatsApp Image 2026-12-09 at 4 35 54 PM (2)" src="https://github.com/user-attachments/assets/4f102cf8-0d33-4422-ad68-9bb137bf0949" />
+
+
+<img width="1600" height="848" alt="WhatsApp Image 2026-12-09 at 4 35 54 PM (1)" src="https://github.com/user-attachments/assets/9e409d8c-db7e-4bfb-aa8f-182cdd569036" />
+
+
+
+**Result:**
+
+The 3D stepped cylindrical part with its central feature was successfully created in 3DEXPERIENCE CATIA Part Design and verified against the assembly view.
