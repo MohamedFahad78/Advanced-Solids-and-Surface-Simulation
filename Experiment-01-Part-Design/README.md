@@ -27,9 +27,19 @@ To make 3D solid parts in **3DEXPERIENCE CATIA** from first-angle hand drawings 
 
 The hand-drawn 2D views were successfully turned into 3D solid models in **3DEXPERIENCE CATIA** with the given dimensions.
 
-**Outcome**
+**Outcomes:**
+
+https://drive.google.com/file/d/1kBHLvZp4AqNKwcuLX_NaZim0l0-KfKCP/view?usp=sharing
+
+https://drive.google.com/file/d/1R_vALz-w3BrhK4M9mioI1z3y841PM9VN/view?usp=sharing
+
+https://drive.google.com/file/d/1C18IkR-eFaI5C7OFzrK1vFllU0Ftc_04/view?usp=sharing
+
 <img width="1257" height="1600" alt="WhatsApp Image 2026-12-10 at 12 00 52 AM" src="https://github.com/user-attachments/assets/d2f2a5e1-92cd-43b3-b157-3c2b72505dc5" />
+
 <img width="1600" height="898" alt="WhatsApp Image 2026-12-09 at 4 35 53 PM (2)" src="https://github.com/user-attachments/assets/3bf5fbdb-a5ee-4b67-9f3f-710f74aea512" />
+
 <img width="1038" height="1280" alt="WhatsApp Image 2026-12-10 at 12 00 51 AM" src="https://github.com/user-attachments/assets/d9eaede2-92a1-44bf-a6d0-5686cbdcad1d" />
+
 <img width="1600" height="851" alt="WhatsApp Image 2026-12-09 at 4 35 53 PM (1)" src="https://github.com/user-attachments/assets/6b272a23-783d-4d57-bf6c-947516e8c2f7" />
 
