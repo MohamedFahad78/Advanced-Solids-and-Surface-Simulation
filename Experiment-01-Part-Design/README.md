@@ -21,12 +21,6 @@ To make 3D solid parts in **3DEXPERIENCE CATIA** from first-angle hand drawings 
 
 6. Check the 3D model and dimensions on screen to make sure everything matches the drawing.
 
-
-
-**Result:**
-
-The hand-drawn 2D views were successfully turned into 3D solid models in **3DEXPERIENCE CATIA** with the given dimensions.
-
 **Outcomes:**
 
 https://drive.google.com/file/d/1kBHLvZp4AqNKwcuLX_NaZim0l0-KfKCP/view?usp=sharing
@@ -43,3 +37,7 @@ https://drive.google.com/file/d/1C18IkR-eFaI5C7OFzrK1vFllU0Ftc_04/view?usp=shari
 
 <img width="1600" height="851" alt="WhatsApp Image 2026-12-09 at 4 35 53 PM (1)" src="https://github.com/user-attachments/assets/6b272a23-783d-4d57-bf6c-947516e8c2f7" />
 
+
+**Result:**
+
+The hand-drawn 2D views were successfully turned into 3D solid models in **3DEXPERIENCE CATIA** with the given dimensions.
