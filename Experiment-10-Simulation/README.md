@@ -23,6 +23,3 @@ https://drive.google.com/file/d/1yh3aBUuQW0uUGZjZrzWceXvBVSdMFc1x/view?usp=shari
 
 The static structural simulation of the 6061-T6 aluminum cantilever beam was completed, showing peak Von Mises stress concentration of 9.97e+6 N/m² at the fixed root junction and lower stress levels toward the free end.
 
----
-
-All 10 experiments are now ready for your GitHub repository. Let me know if you want a clean main `README.md` table linking all 10 folders together or quick steps to generate your 10 QR codes.
