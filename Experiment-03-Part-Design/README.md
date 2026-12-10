@@ -24,6 +24,8 @@ To create a 3D stepped cylindrical part with a central boss and bore in 3DEXPERI
 
 https://drive.google.com/file/d/1dMIsXiTP7tqmakr0c3JaO80IWrfwGUcf/view?usp=sharing
 
+https://drive.google.com/file/d/1NauSYlyzQuU5iqPb8HKQBpi1f-9N2FYN/view?usp=drivesdk
+
 
 
 <img width="1600" height="852" alt="WhatsApp Image 2026-12-09 at 4 35 54 PM (2)" src="https://github.com/user-attachments/assets/4f102cf8-0d33-4422-ad68-9bb137bf0949" />
